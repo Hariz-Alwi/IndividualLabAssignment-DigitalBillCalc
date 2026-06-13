@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About App and Developer"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="10dp"/>
+
+        <ImageView
+            android:id="@+id/imageViewProfile"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:src="@drawable/developer_image"/>
+
+        <TextView
+            android:id="@+id/textViewName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Developer Details"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingTop="10dp"/>
+
+        <TextView
+            android:id="@+id/textViewStudentName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name: Muhammad Hariz Alwi Bin Yaakob Alwi"/>
+
+        <TextView
+            android:id="@+id/textViewStudentId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2025188003"/>
+
+        <TextView
+            android:id="@+id/textViewCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ICT602 Mobile Technology and Development"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Description"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:paddingTop="15dp"/>
+
+        <TextView
+            android:id="@+id/textViewDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electric Bill Calculator is a mobile application that helps users estimate their monthly electricity bills based on electricity usage and rebate percentage. Users can calculate charges, save records, view bill history, update information, and delete records through a simple and user-friendly interface."/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How To Use the App?"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:paddingTop="15dp"/>
+
+        <TextView
+            android:id="@+id/textViewInstruction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Click Add New Bill&#10;2. Select Month&#10;3. Enter electricity usage&#10;4. Select rebate percentage&#10;5. Click Calculate&#10;6. Click Save&#10;7. Tap a record to view, update or delete records"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Website"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:paddingTop="15dp"/>
+
+        <TextView
+            android:id="@+id/textViewGithub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="https://github.com/Hariz-Alwi"
+            android:textColor="#1976D2"/>
+
+        <TextView
+            android:id="@+id/textViewCopyright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Muhammad Hariz Alwi Bin Yaakob Alwi. All Rights Reserved."
+            android:paddingTop="20dp"/>
+
+        <Button
+            android:id="@+id/buttonBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="#1976D2"
+            android:text="Back" />
+
+    </LinearLayout>
+
+</ScrollView>
