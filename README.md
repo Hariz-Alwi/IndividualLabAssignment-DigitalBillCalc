@@ -1,0 +1,1 @@
+Electric Bill Calculator is a mobile application that helps users estimate their monthly electricity bills based on electricity usage and rebate percentage. Users can calculate charges, save records, view bill history, update information, and delete records through a simple and user-friendly interface.
